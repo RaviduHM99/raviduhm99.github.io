@@ -17,8 +17,8 @@ layout: default
     <div style="width: 100%; height: 250px; border-radius: 24px; background: url('{{ "/assets/img/external/background.jpg" | relative_url }}') center/cover no-repeat;"></div>
     
     <!-- Profile Photo Overlay -->
-    <div style="position: absolute; bottom: -60px; left: 24px; width: 150px; height: 150px; border: 4px solid white; box-shadow: 0 4px 8px rgba(0,0,0,0.1); border-radius: 50%; overflow: hidden;">
-      <img src="{{ '/assets/img/external/profile.jpg' | relative_url }}" alt="Ravidu Munasinghe" style="width: 100%; height: 100%; object-fit: cover;">
+    <div style="position: absolute; bottom: -60px; left: 24px; width: 150px; height: 150px; border: 2px solid white; box-shadow: 0 4px 8px rgba(0,0,0,0.1); border-radius: 50%; overflow: hidden;">
+      <div role="img" aria-label="Ravidu Munasinghe" style="width: 100%; height: 100%; background-image: url('{{ '/assets/img/external/profile.jpg' | relative_url }}'); background-size: cover; background-position: center;"></div>
     </div>
   </div>
 
@@ -59,8 +59,16 @@ layout: default
   
   <!-- About Section -->
   <section class="about-section" style="margin-bottom: 2rem;">
-    <p>Welcome to my personal website. FPGA Engineer and Digital Design Enthusiast with expertise in hardware verification and design. I specialize in FPGA development, digital IC design, and embedded systems. Passionate about exploring new technologies and solving challenging problems in my field.</p>
-  </section>
+    <p>Welcome to my personal website!!! <p>
+    <p>I am an ASIC/FPGA Researcher & Engineer with hands-on experience in Digital IC design across multiple nanometer technologies, from RTL design and verification through physical implementation, using industry-standard EDA tools including Synopsys and Cadence flows. Skilled in implementing and validating designs on AMD/Altera FPGA boards, including high-speed communication interfaces and embedded Linux integration.<p> 
+    <p>My technical interests span IC design, heterogeneous integration, semiconductor packaging and silicon photonics. I've become particularly interested in advanced packaging and heterogeneous integration, and their potential to reshape the way future computing systems are designed and built.<p>
+    <p style="margin-bottom: 0.4rem;">Current Affairs:</p>
+    <ul>
+      <li>Building and Testing <b> Samsung 5nm </b> scripts for CGRA4ML using Cadence tools</li>
+      <li>Pursuing the <b> Introduction to Semiconductor and MEMS Fabrication Specialization </b>  by <b> University of Minnesota </b></li>
+      <li>Independent Project of developing a <b>128Gb/s Simultaneous Bidirectional Die-to-Die Multi-Channel Transceiver</b> as a part of <b>ECEN 721: Optical Interconnects Circuits and Systems, Texas A&amp;M University</b></li>
+    </ul>
+    </section>
   
   <!-- Education Section -->
   <section class="education-section" style="margin-bottom: 3rem;">
@@ -73,16 +81,16 @@ layout: default
         </div>
         <!-- Details -->
         <div style="flex: 1;">
-          <h4 style="margin-top: 0; margin-bottom: 4px;">University of Moratuwa</h4>
-          <p style="margin: 0 0 2px 0; font-weight: 600; font-size: 1.1rem;">Bachelor of Science (Hons)</p>
-          <p style="margin: 0 0 2px 0; font-size: 1.05rem;">Electronic and Telecommunication Engineering</p>
+          <h4 style="margin-top: 0; margin-bottom: 4px;"><a href="https://uom.lk/" target="_blank" rel="noopener noreferrer" style="color: #8B4513; text-decoration: none;">University of Moratuwa</a></h4>
+          <p style="margin: 0 0 2px 0; font-weight: 600; font-size: 1.1rem;">Bachelor of Science (Hons) | First Class | GPA : 3.82/4.2</p>
+          <p style="margin: 0 0 2px 0; font-size: 1.05rem;"><a href="https://ent.uom.lk" target="_blank" rel="noopener noreferrer" style="color: #D4A017; text-decoration: none;">Electronic and Telecommunication Engineering</a></p>
           <p style="margin: 0; color: #666; font-size: 0.95rem;">Jan 2020 – Jun 2024</p>
         </div>
       </div>
     </div>
   </section>
   
-  <!-- Professional Experience Section -->
+  <!-- Professional & Research Experience Section -->
   <section class="experience-section" style="margin-bottom: 3rem;">
     <h2 style="margin-bottom: 1.5rem;">Professional Experience</h2>
     <div style="display: flex; flex-wrap: wrap; gap: 20px;">
@@ -90,24 +98,37 @@ layout: default
       <div style="display: flex; flex: 1 1 calc(50% - 10px); min-width: 300px; align-items: flex-start;">
         <!-- Logo -->
         <div style="flex: 0 0 100px; margin-right: 20px;">
-          <div style="width: 100px; height: 100px; border-radius: 12px; background-image: url('{{ "/assets/img/external/katim.png" | relative_url }}'); background-size: cover; background-position: center; background-repeat: no-repeat;"></div>
+          <div class="theme-outline" style="width: 100px; height: 100px; border-radius: 12px; background-image: url('{{ "/assets/img/external/ENTC.png" | relative_url }}'); background-size: cover; background-position: center; background-repeat: no-repeat;"></div>
         </div>
         <!-- Details -->
         <div style="flex: 1;">
-          <h4 style="margin-top: 0; margin-bottom: 4px;">FPGA Engineer</h4>
-          <p style="margin: 0 0 2px 0; font-weight: 600; font-size: 1.1rem;"><strong>Katim LLC.</strong></p>
-          <p style="margin: 0; color: #666; font-size: 0.95rem;">Jun 2024 – Present</p>
+          <h4 style="margin-top: 0; margin-bottom: 4px;">Researcher</h4>
+          <p style="margin: 0 0 2px 0; font-weight: 600; font-size: 1.1rem;"><strong>Collaboration with Kastner Research Group</strong></p>
+          <p style="margin: 0; color: #666; font-size: 0.95rem;">Aug 2023 – Present</p>
         </div>
       </div>
       <!-- Second Experience -->
       <div style="display: flex; flex: 1 1 calc(50% - 10px); min-width: 300px; align-items: flex-start;">
         <!-- Logo -->
         <div style="flex: 0 0 100px; margin-right: 20px;">
-          <div style="width: 100px; height: 100px; border-radius: 12px; background-image: url('{{ "/assets/img/external/sifive.png" | relative_url }}'); background-size: cover; background-position: center; background-repeat: no-repeat;"></div>
+          <div style="width: 100px; height: 100px; border-radius: 12px; background-image: url('{{ "/assets/img/external/katim.png" | relative_url }}'); background-size: cover; background-position: center; background-repeat: no-repeat;"></div>
         </div>
         <!-- Details -->
         <div style="flex: 1;">
-          <h4 style="margin-top: 0; margin-bottom: 4px;">Verification Engineer (Intern)</h4>
+          <h4 style="margin-top: 0; margin-bottom: 4px;">FPGA/DSP R&D Engineer</h4>
+          <p style="margin: 0 0 2px 0; font-weight: 600; font-size: 1.1rem;"><strong>Katim LLC.</strong></p>
+          <p style="margin: 0; color: #666; font-size: 0.95rem;">Jun 2024 – May 2026</p>
+        </div>
+      </div>
+      <!-- Third Experience -->
+      <div style="display: flex; flex: 1 1 calc(50% - 10px); min-width: 300px; align-items: flex-start;">
+        <!-- Logo -->
+        <div style="flex: 0 0 100px; margin-right: 20px;">
+          <div class="theme-outline" style="width: 100px; height: 100px; border-radius: 12px; background-image: url('{{ "/assets/img/external/sifive.png" | relative_url }}'); background-size: cover; background-position: center; background-repeat: no-repeat;"></div>
+        </div>
+        <!-- Details -->
+        <div style="flex: 1;">
+          <h4 style="margin-top: 0; margin-bottom: 4px;">Electronic Engineering Intern (VLSI) </h4>
           <p style="margin: 0 0 2px 0; font-weight: 600; font-size: 1.1rem;"><strong>SiFive Inc.</strong></p>
           <p style="margin: 0; color: #666; font-size: 0.95rem;">Jan 2023 – Jun 2023</p>
         </div>

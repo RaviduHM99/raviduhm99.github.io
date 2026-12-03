@@ -168,3 +168,18 @@
     }
   }
 }
+
+.theme-outline {
+  box-sizing: border-box;
+  border: 1px solid #000;
+}
+
+html[data-mode='dark'] .theme-outline {
+  border-color: #fff;
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-mode='light']) .theme-outline {
+    border-color: #fff;
+  }
+}
