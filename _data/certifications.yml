@@ -1,3 +1,51 @@
+- title: "Semiconductor Packaging"
+  date: "2026/10/22"
+  url: "https://drive.google.com/file/d/1K7A--dJnWrI520Bo6v00nO1_0DE6NEP9/view?usp=sharing"
+
+- title: "Designing with Integrity 3D-IC v25.1 Exam"
+  date: "2026/10/12"
+  url: "https://www.credly.com/badges/21101736-7f6e-4712-bd5a-2b7e66306439/public_url"
+
+- title: "Genus Synthesis Solution with Stylus Common UI v25.1 Exam"
+  date: "2026/10/12"
+  url: "https://www.credly.com/badges/c2a135bb-4932-4b27-bc68-af6c84ee7285/public_url"
+
+- title: "Advanced Synthesis with Genus Stylus Common UI v25.1 Exam"
+  date: "2026/06/12"
+  url: "https://www.credly.com/badges/e58bb5f4-fe40-415c-82f1-479d5d107ab5/public_url"
+
+- title: "Genus Physical Synthesis Flow v25.1 Exam"
+  date: "2026/06/12"
+  url: "https://www.credly.com/badges/b0aae8a8-9b70-4ab1-8ac1-795524fc1b18/public_url"
+
+- title: "Design Compiler NXT: RTL Synthesis Exam"
+  date: "2026/06/05"
+  url: "https://www.credly.com/badges/8efb8b8d-b313-4123-8a20-b8ff59cb55cf/public_url"
+
+- title: "Design Compiler NXT: Low Power Exam"
+  date: "2026/06/03"
+  url: "https://www.credly.com/badges/b240b3ef-d1b0-4c4a-a45b-312d6b12822a/public_url"
+
+- title: "GIT for FPGA Engineer"
+  date: "2026/06/02"
+  url: "https://drive.google.com/file/d/14fjPd1GEFPxO-R8ezgQCi99g4JJc5wzm/view?usp=sharing"
+
+- title: "Prompt Engineering for RTL Verification Engineers"
+  date: "2026/06/02"
+  url: "https://drive.google.com/file/d/1OvEuqMSuxoI624eE7U24mvhMgjB1Plx_/view?usp=sharing"
+
+- title: "Design Space Optimization AI (DSO.ai): Foundation"
+  date: "2026/05/29"
+  url: "https://drive.google.com/file/d/1gMSgHBp5Vk8iTEDLQoTNZI6kswy_8Nez/view?usp=sharing"
+
+- title: "VCS: RTL and Gate-Level Simulation"
+  date: "2026/05/24"
+  url: "https://drive.google.com/file/d/1ygYGHWQKSRMkwgansWc8YRYqLx1DAugX/view?usp=sharing"
+
+- title: "Language: SystemVerilog Verification Using UVM"
+  date: "2026/03/14"
+  url: "https://drive.google.com/file/d/18bV0caJJkkFy-M3qD5aO19a0Xr8qNwP2/view?usp=sharing"
+
 - title: "Design Compiler NXT: RTL Synthesis"
   date: "2026/03/11"
   url: "https://drive.google.com/file/d/1Rvb4HIsX_E5-NG_fivS19qMnmN9K_hf9/view"
@@ -5,6 +53,10 @@
 - title: "IC Compiler II: Block Level Implementation"
   date: "2026/02/26"
   url: "https://drive.google.com/file/d/1SAX3jOUdBx949EkS8-NyfMto4ZPmrdPx/view"
+
+- title: "Fusion Compiler: Design Creation and Synthesis"
+  date: "2026/02/07"
+  url: "https://drive.google.com/file/d/1eX5SU-GC853Vt-xaf1qVHQx_G5gi_pnv/view?usp=drive_link"
 
 - title: "Language: SystemVerilog Assertions for Formal Verification"
   date: "2025/11/17"
