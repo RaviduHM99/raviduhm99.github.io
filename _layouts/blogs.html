@@ -150,7 +150,9 @@ layout: default
 
 <div class="container">
   <h1 style="margin-bottom: 2rem;">{{ section_title }}</h1>
-  
+  <p class="text-muted">Under construction...</p>
+
+  {% comment %}
   <div class="row">
       {% for post in all_pinned %}
         <article class="card-wrapper card col-12 mb-4">
@@ -215,6 +217,7 @@ layout: default
       {% endif %}
     {% endif %}
   </div>
+  {% endcomment %}
 </div>
 
 <script>
